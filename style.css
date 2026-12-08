@@ -201,7 +201,7 @@
 }
 
 #return {
-    float : right;
+  text-align: right;
 }
 .footer {
   background-color: #2c3e50;
